@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CRITTER QUEST</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--NAVBAR-->
+    <nav class="navbar">
+      <div class="logo"><h1>CritterQuest</h1> by <span id="creator">@levinjstn</span></div>
+
+      <ul class="nav-links">
+        <li class="btn"><a href="#">About</a></li>
+        <li class="btn"><a href="#">Play</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main-->
+    <section class="container">
+        
+      <!--image container-->
+      <div class="image-container">
+        <img
+          src="https://www.nylabone.com/-/media/project/oneweb/nylabone/images/dog101/10-intelligent-dog-breeds/golden-retriever-tongue-out.jpg?h=430&w=710&hash=7FEB820D235A44B76B271060E03572C7"
+          alt=""
+        />
+      </div>
+      <!--question container-->
+      <div class="question-container">
+        
+        <h2>What animal is this?</h2>
+
+        <form action="#">
+          <div>
+            <input type="radio" name="animal" value="option1" id="option1" />
+            <label for="option1">dog</label>
+          </div>
+          <div>
+            <input type="radio" name="animal" value="option2" id="option2" />
+            <label for="option2">cat</label>
+          </div>
+          <div>
+            <input type="radio" name="animal" value="option3" id="option3" />
+            <label for="option3">bear</label>
+          </div>
+          <button type="button" id="submit-btn">submit</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
